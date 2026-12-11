@@ -1,0 +1,4 @@
+node_modules/
+*.json.out
+report.*
+!package.json

@@ -1,0 +1,45 @@
+{
+  "name": "crawler-view",
+  "version": "1.0.0",
+  "description": "See a website the way Google, Bing and AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot) see it: access per crawler, robots.txt rules, words in the raw HTML vs after JavaScript, and on-page SEO basics.",
+  "type": "module",
+  "bin": {
+    "crawler-view": "crawler-view.mjs"
+  },
+  "files": [
+    "crawler-view.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "playwright-core": ">=1.40"
+  },
+  "peerDependenciesMeta": {
+    "playwright-core": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  },
+  "keywords": [
+    "seo",
+    "crawler",
+    "ai-search",
+    "gptbot",
+    "claudebot",
+    "perplexitybot",
+    "robots-txt",
+    "llms-txt",
+    "aeo",
+    "geo",
+    "javascript-seo",
+    "cli"
+  ],
+  "author": "Halo Concepts (https://www.haloconcepts.ca)",
+  "homepage": "https://www.haloconcepts.ca/ai-visibility-checker",
+  "license": "MIT"
+}
